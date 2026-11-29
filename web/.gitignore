@@ -90,4 +90,5 @@ ENV/
 
 # Exclude all the weird files in db folder
 web/sqli/db/*
+sqli/db/*
 !web/sqli/db/init.db
