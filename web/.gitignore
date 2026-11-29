@@ -89,5 +89,5 @@ ENV/
 .ropeproject
 
 # Exclude all the weird files in db folder
-sqli/db/*
-!sqli/db/init.db
+web/sqli/db/*
+!web/sqli/db/init.db
